@@ -8,14 +8,14 @@ This is an unofficial fan game. It is not affiliated with any protocol team.
 
 ## Live site
 
-https://blackcapeth.github.io/snarkpop/
+https://blackcapweb.github.io/snarkpop/
 
 ## How to use
 
 The site is a single static `index.html` file. Clone the repository and open that file in a browser:
 
 ```
-git clone https://github.com/blackcapeth/snarkpop.git
+git clone https://github.com/blackcapweb/snarkpop.git
 cd snarkpop
 ```
 
